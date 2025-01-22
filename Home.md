@@ -1,3 +1,5 @@
+# GitSync Beginner's Guide
+
 > [!important]
 > **Prerequisite:** Visit the [GitHub signup page](https://github.com/signup) and create an account!
 
