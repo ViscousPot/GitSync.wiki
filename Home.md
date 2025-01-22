@@ -1,4 +1,4 @@
-# GitSync Beginner's Guide
+# GitSync Initial Repository Setup
 
 > [!important]
 > **Prerequisite:** Visit the [GitHub signup page](https://github.com/signup) and create an account!
@@ -45,6 +45,8 @@ The app will guide you through the setup process when you install it, for the mo
 3. Select a (or create a new) empty local directory to hold your synced files
 4. **(optional)** Turn on auto sync when a particular app is opened or closed on the device
 
+# Useful Links
+- [How to resolve merge conflicts](https://github.com/ViscousPot/GitSync/wiki/Resolve-Merge-Conflicts)
 <!-- Links out  -->
 <!-- - how to setup desktop side git sync -->
 <!-- - how to authenticate with ssh -->
