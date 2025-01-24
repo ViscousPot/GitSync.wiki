@@ -16,9 +16,9 @@
 GitSync is an Android git client that simplifies syncing a folder between a git remote and a local directory. With a one-time setup, it works in the background to keep files in sync and offers numerous manual sync options.
 
 ### I don't have a Git repository yet
-- [Learn how to create and start using Git & GitSync from scratch](https://github.com/ViscousPot/GitSync/wiki/Total-Beginner's-Guide)
+- **[Learn how to create and start using Git & GitSync from scratch](https://github.com/ViscousPot/GitSync/wiki/Total-Beginner's-Guide)**
 ### I have a repository but haven't cloned it
-- [Steps to clone and sync your repository with GitSync](https://github.com/ViscousPot/GitSync/wiki/Sync-Mechanisms#manual-sync)
+- **[Steps to clone and sync your repository with GitSync](https://github.com/ViscousPot/GitSync/wiki/Sync-Mechanisms#manual-sync)**
 ### I have a cloned repository and want to use GitSync
 - **This one is super simple!** First, download and install `GitSync` on the device
 - Follow onboarding and authenticate with your [auth method](https://github.com/ViscousPot/GitSync/wiki/Authentication-Methods)
@@ -27,9 +27,9 @@ GitSync is an Android git client that simplifies syncing a folder between a git 
 - Enable one of the many provided [sync methods](https://github.com/ViscousPot/GitSync/wiki/Sync-Mechanisms#manual-sync)
 
 ## Useful Links
-- [How to resolve merge conflicts](https://github.com/ViscousPot/GitSync/wiki/Resolve-Merge-Conflicts)
+- **[How to setup Obsidian Git on Desktop](https://github.com/ViscousPot/GitSync/wiki/Setup-Obisidian-Git-on-Desktop)**
+- **[How to resolve merge conflicts](https://github.com/ViscousPot/GitSync/wiki/Resolve-Merge-Conflicts)**
 <!-- Links out  -->
-<!-- - how to setup desktop side git sync -->
 <!-- - how to authenticate with ssh -->
 <!-- - how to add multiple repos -->
 <!-- - how to deal with merge conflicts -->
