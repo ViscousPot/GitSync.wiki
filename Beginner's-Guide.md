@@ -1,6 +1,7 @@
 
 > [!important]
-> **Prerequisite:** Visit the [GitHub signup page](https://github.com/signup) and create an account!
+> **Prerequisites:** 
+> <br />- Visit the [GitHub signup page](https://github.com/signup) and create an account!
 
 ## Creating a private repository
 
@@ -28,7 +29,7 @@ We will be creating a new private repository on GitHub to hold the files you wan
     - Name (required)
     - Description (optional)
     - No need to initialize with a README, add a .gitignore, or select a license.
-- Click "Create repository".
+6. Click "Create repository".
 
 ![Screen Shot 2025-01-20 at 19 45 14](https://github.com/user-attachments/assets/8bbb363a-3908-4682-b676-4c480557cacb)
 
