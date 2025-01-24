@@ -32,5 +32,4 @@ GitSync is an Android git client that simplifies syncing a folder between a git 
 <!-- Links out  -->
 <!-- - how to authenticate with ssh -->
 <!-- - how to add multiple repos -->
-<!-- - how to deal with merge conflicts -->
 <!-- - how to manual sync -->
