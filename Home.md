@@ -1,51 +1,32 @@
-# GitSync Initial Repository Setup
+<div align="center">
+  <img src="https://github.com/ViscousPot/GitSync/raw/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" width="140" />
 
-> [!important]
-> **Prerequisite:** Visit the [GitHub signup page](https://github.com/signup) and create an account!
+  <br />
+  <br />
 
-## Creating a private repository
+  <p>
+    <a href="https://play.google.com/store/apps/details?id=com.viscouspot.gitsync" target="_blank"><img src="https://github.com/user-attachments/assets/168cb841-392d-493a-bc47-a9e3e8a61a62" alt="Get it on Google Play" width="174"></a>
+    &nbsp;&nbsp;
+    <a href="https://apt.izzysoft.de/fdroid/index/apk/com.viscouspot.gitsync" target="_blank"><img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroidButtonGreyBorder_nofont.png" alt="Get it on Izzy On Droid" width="174"></a>
+  </p>
+</div>
 
-> [!note]
-> If you already have an existing repository synced from another location, you can skip this step.
+## Getting Started
 
-[what is a repository?](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)
+GitSync is an Android git client that simplifies syncing a folder between a git remote and a local directory. With a one-time setup, it works in the background to keep files in sync and offers numerous manual sync options.
 
-We will be creating a new private repository on GitHub to hold the files you want to sync. While this offers a secure and private solution, keep in mind that no system is completely immune to determined attackers.
+### I don't have a Git repository yet
+- [Learn how to create and start using Git & GitSync from scratch](https://github.com/ViscousPot/GitSync/wiki/Total-Beginner's-Guide)
+### I have a repository but haven't cloned it
+- [Steps to clone and sync your repository with GitSync](https://github.com/ViscousPot/GitSync/wiki/Sync-Mechanisms#manual-sync)
+### I have a cloned repository and want to use GitSync
+- **This one is super simple!** First, download and install `GitSync` on the device
+- Follow onboarding and authenticate with your [auth method](https://github.com/ViscousPot/GitSync/wiki/Authentication-Methods)
+- Select `I have a local repository` when prompted with the `Clone remote repository` screen
+- Locate and select your local repository
+- Enable one of the many provided [sync methods](https://github.com/ViscousPot/GitSync/wiki/Sync-Mechanisms#manual-sync)
 
-1. Log into your GitHub account.
-2. Click your profile icon in the top right.
-
-![Profile icon on github.com](https://github.com/user-attachments/assets/5b394787-4773-4aa3-8068-41a514dfe826)
-
-3. Select "Repositories" from the sidebar.
-
-!["Repositories" in sidebar](https://github.com/user-attachments/assets/389e683a-6101-4f76-98a3-43cd6950f51a)
-
-4. Click "New" to create a new repository.
-
-![New repository button on github.com](https://github.com/user-attachments/assets/0eb2b93a-a4d7-4b5a-b37f-cb97ca38ede0)
-
-5. Enter the repository details:
-    - Name (required)
-    - Description (optional)
-    - No need to initialize with a README, add a .gitignore, or select a license.
-- Click "Create repository".
-
-![Screen Shot 2025-01-20 at 19 45 14](https://github.com/user-attachments/assets/8bbb363a-3908-4682-b676-4c480557cacb)
-
-#### You’re all set!
-
-
-## Cloning the repository on Android
-
-The app will guide you through the setup process when you install it, for the most part. However, here are detailed instructions for key steps you need to have completed:
-
-1. Authenticate with the default GitHub oAuth option
-2. Select the repo you created in the previous step from the "Clone remote repository" list
-3. Select a (or create a new) empty local directory to hold your synced files
-4. **(optional)** Turn on auto sync when a particular app is opened or closed on the device
-
-# Useful Links
+## Useful Links
 - [How to resolve merge conflicts](https://github.com/ViscousPot/GitSync/wiki/Resolve-Merge-Conflicts)
 <!-- Links out  -->
 <!-- - how to setup desktop side git sync -->
