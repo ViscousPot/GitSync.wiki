@@ -41,5 +41,6 @@ GitSync will guide you through the setup process when you install it, for the mo
 
 1. Authenticate with the default GitHub oAuth option ([or any other provided auth option](https://github.com/ViscousPot/GitSync/wiki/Authentication-Methods))
 2. Select the repo you created in the previous step from the "Clone remote repository" list
-3. Select a (or create a new) empty local directory to hold your synced files
-4. **(optional)** Turn on auto sync when a particular app is opened or closed on the device ([or use one of the many other sync options provided](https://github.com/ViscousPot/GitSync/wiki/Sync-Mechanisms#manual-sync))
+3. Select a (or create a new) **empty** local directory to hold the files to be synced and wait for the initial clone to complete
+4. **(optional)** Copy any initial contents you want to start with into the directory from the previous step
+5. **(optional)** Turn on auto sync when a particular app is opened or closed on the device ([or use one of the many other sync options provided](https://github.com/ViscousPot/GitSync/wiki/Sync-Mechanisms#manual-sync))
