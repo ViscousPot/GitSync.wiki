@@ -1,7 +1,7 @@
 
 ## oAuth
 
-One-click browser authentication, sufficient for most users
+One-click browser-based oauth authentication, sufficient for most users
 
  - GitHub
  - Gitea
