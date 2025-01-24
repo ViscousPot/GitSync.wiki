@@ -1,7 +1,7 @@
 
 > [!important]
-> **Prerequisites:** 
-> <br />- Visit the [GitHub signup page](https://github.com/signup) and create an account!
+> ### Prerequisites
+> - Visit the [GitHub signup page](https://github.com/signup) and create an account!
 
 ## Creating a private repository
 
