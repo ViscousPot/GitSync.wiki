@@ -26,7 +26,7 @@
 - Follow your OS-specific directions to add a quick tile
 - Select the quick tile labeled `Sync - GitSync` or `Manual Sync - GitSync`
 - Clicking the quick tile will trigger a sync (in the same way as the in-app sync button)
-  - `Manual Sync` variant will open the app and dialog associated
+  - `Manual Sync` variant will open the app and [dialog associated](https://github.com/ViscousPot/GitSync/wiki/Sync-Mechanisms#manual-sync)
 
 ## Auto Sync 
 
