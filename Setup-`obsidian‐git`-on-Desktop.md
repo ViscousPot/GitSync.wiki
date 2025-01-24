@@ -1,10 +1,10 @@
 
 > [!important]
-> **Prerequisites:** 
-> <br />- **Obsidian** installed on your desktop ([Download Obsidian](https://obsidian.md/download)).
-> <br />- **GitHub Desktop** installed ([Download GitHub Desktop](https://desktop.github.com)).
-> <br />- A GitHub account ([Create an account](https://github.com/signup)).
-> <br />- Completed the [Beginner's Guide](https://github.com/ViscousPot/GitSync/wiki/Beginner's-Guide)
+> ### Prerequisites
+> - **Obsidian** installed on your desktop ([Download Obsidian](https://obsidian.md/download)).
+> - **GitHub Desktop** installed ([Download GitHub Desktop](https://desktop.github.com)).
+> - A GitHub account ([Create an account](https://github.com/signup)).
+> - Completed the [Beginner's Guide](https://github.com/ViscousPot/GitSync/wiki/Beginner's-Guide)
 
 
 
@@ -42,7 +42,7 @@
 - **Pushing Changes**: Obsidian-Git automatically commits and pushes changes based on the set interval.
 
 > [!important]
-> **`obsidian-git` will interfere with GitSync on mobile, so you will need to disable it on your mobile devices!**
-> <br /> This can easily be done by opening your Obsidian vault on your mobile device, scrolling to the bottom of the `Git` settings and enabling `disable on this device`
+> **The plugin `obsidian-git` will interfere with GitSync, so you will need to disable it on your mobile devices!**
+> <br />This can easily be done by opening your Obsidian vault on your mobile device, scrolling to the bottom of the `Git` settings and enabling `disable on this device`
 
 You’re now set up to sync your Obsidian vault on Desktop!
