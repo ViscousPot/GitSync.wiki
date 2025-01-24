@@ -1,4 +1,4 @@
-## In App Sync
+## In App
 
 ### Sync Now
 > [!warning]
