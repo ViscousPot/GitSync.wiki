@@ -5,21 +5,21 @@
 > This cannot be used when there is an ongoing merge conflict
 - Triggers a standard sync (pull & push)
 
-### Manual Sync
-> [!warning]
-> This cannot be used when there is an ongoing merge conflict
-- Opens a dialog to allow the user to selectively commit and push file changes
+### Force Push
+- Force pushes all local changes to remote so that they are matching
+
+### Force Pull
+- Force pulls all remote changes to local so that they are matching
 
 ### Pull Changes
 > [!warning]
 > This cannot be used when there is an ongoing merge conflict or any uncommitted changes
 - Pulls any remote changes to local
 
-### Force Push
-- Force pushes all local changes to remote so that they are matching
-
-### Force Pull
-- Force pulls all remote changes to local so that they are matching
+### Manual Sync
+> [!warning]
+> This cannot be used when there is an ongoing merge conflict
+- Opens a dialog to allow the user to selectively commit and push file changes
 
 ## Quick Tile
 
