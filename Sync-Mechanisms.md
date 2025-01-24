@@ -1,8 +1,32 @@
+## In App Sync
+
+### Sync Now
+> [!warning]
+> This cannot be used when there is an ongoing merge conflict
+- Triggers a standard sync (pull & push)
+
+### Manual Sync
+> [!warning]
+> This cannot be used when there is an ongoing merge conflict
+- Opens a dialog to allow the user to selectively commit and push file changes
+
+### Pull Changes
+> [!warning]
+> This cannot be used when there is an ongoing merge conflict or any uncommitted changes
+- Pulls any remote changes to local
+
+### Force Push
+- Force pushes all local changes to remote so that they are matching
+
+### Force Pull
+- Force pulls all remote changes to local so that they are matching
+
 ## Quick Tile
 
 - Follow your OS-specific directions to add a quick tile
-- Select the quick tile labeled `GitSync`
+- Select the quick tile labeled `Sync - GitSync` or `Manual Sync - GitSync`
 - Clicking the quick tile will trigger a sync (in the same way as the in-app sync button)
+  - `Manual Sync` variant will open the app and dialog associated
 
 ## Auto Sync 
 
