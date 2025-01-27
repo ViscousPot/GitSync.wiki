@@ -30,10 +30,12 @@
 ## Configure Obsidian-Git
 1. Go to **Settings** > **Obsidian Git**.
 2. Set the following options:
-   - **Vault backup interval**: (e.g., 5 minutes).
-   - **Commit message**: Customize or leave as default.
-   - **Pull changes on startup**: Enabled.
-   - **Auto-push**: Enabled.
+   - **Auto commit-and-sync interval (minutes)**: (e.g., 5 minutes).
+   - **Auto commit-and-sync after stopping file edits**: Enabled.
+   - **Commit message on auto commit-and-sync**: Customize or leave as default.
+   - **Pull on startup**: Enabled.
+   - **Push on commit-and-sync**: Enabled.
+   - **Pull on commit-and-sync**: Enabled.
 3. Save changes.
 
 
